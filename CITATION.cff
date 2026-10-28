@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Bias-aware space-time costing of 15-to-1 magic state factories on cat-qubit repetition codes"
+type: software
+authors:
+  - family-names: "Degala"
+    given-names: "Chenchupradeep"
+version: "0.1.0"
+date-released: "2026-10-28"
+license: MIT
+repository-code: "https://github.com/pradeepdegalaroyal/cat-qubit-magic-state-factory-costing"
+abstract: "A simulation study of how the bit-flip floor of a cat-qubit repetition code changes the cheapest multi-level 15-to-1 magic state factory."
+keywords:
+  - magic state distillation
+  - cat qubits
+  - repetition code
+  - resource estimation

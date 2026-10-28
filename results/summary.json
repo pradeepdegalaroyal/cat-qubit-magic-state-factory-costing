@@ -1,0 +1,92 @@
+{
+  "n_designs": 8355,
+  "quick": false,
+  "filter_max_abs_z": 1.7584581110158986,
+  "leading_coefficient_35": 35.105377957401224,
+  "pareto_size": 109,
+  "phase_cells": 196,
+  "phase_cells_coopt_feasible": 185,
+  "phase_cells_fixed_infeasible_but_coopt_feasible": 1,
+  "phase_ratio_median": 1.0,
+  "phase_ratio_max": 4.6178510605790715,
+  "phase_cells_physical_stage_optimal": 54,
+  "nophys_over_coopt_median": 1.0,
+  "nophys_over_coopt_max": 7.404500989493649,
+  "phase_cells_nophys_infeasible_but_coopt_feasible": 0,
+  "phase_cells_blind8_misses_target": 188,
+  "robust_volume_mean": {
+    "co-optimised cat size and distances": [
+      1924.9836375821283,
+      19068.0958175668,
+      48871.18685556644,
+      192155.20012298654,
+      355753.0447013272
+    ],
+    "fixed cat size 12": [
+      2373.618647060484,
+      19068.0958175668,
+      null,
+      null,
+      null
+    ],
+    "fixed cat size 16": [
+      3271.9867420503397,
+      20444.962309562598,
+      48871.18685556644,
+      null,
+      null
+    ],
+    "fixed cat size 20": [
+      7764.646361898837,
+      23603.822431027475,
+      57755.10597646132,
+      192155.20012298654,
+      355753.0447013272
+    ]
+  },
+  "robust_volume_std": {
+    "co-optimised cat size and distances": [
+      608.483277997393,
+      2119.691260634869,
+      21303.281527549163,
+      150408.37168867586,
+      46721.78398963118
+    ],
+    "fixed cat size 12": [
+      1137.0933572340366,
+      2119.691260634869,
+      null,
+      null,
+      null
+    ],
+    "fixed cat size 16": [
+      1318.1433284872764,
+      2480.348574888052,
+      21303.281527549163,
+      null,
+      null
+    ],
+    "fixed cat size 20": [
+      8113.701148781403,
+      2845.6504506255096,
+      19921.979435586833,
+      150408.37168867586,
+      46721.78398963118
+    ]
+  },
+  "robust_nbar_star_mean": [
+    10.0,
+    12.0,
+    16.0,
+    20.0,
+    20.0
+  ],
+  "robust_nbar_star_std": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "runtime_s": 69.1
+}
