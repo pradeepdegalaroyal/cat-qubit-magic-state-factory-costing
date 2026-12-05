@@ -12,9 +12,9 @@ Simulation study with a parametric, uncalibrated device model (defaults: phase-f
 |---|---|---|---|---|
 | 1e-4 | n = 10, d = 3, 1.17e3 (55) | n = 12: 2.57e3 (2.2x more) | 1.20 (misses) | 0.52 (meets) |
 | 1e-6 | n = 12, d = 3-5, 2.11e4 (99) | n = 12: 2.11e4 (same) | 1.24e3 (misses) | 0.74 (meets) |
-| 1e-9 | n = 16, d = 3-9, 2.95e4 (187) | n = 16: 2.95e4 (same) | 1.42e5 (misses) | 5.55e2 (misses) |
-| 1e-12 | n = 20, d = 3-5-13, 3.76e5 (275) | only n = 20 reaches it | 4.32e5 (misses) | 2.05e5 (misses) |
-| 1e-15 | n = 20, d = 3-5-15, 3.83e5 (319) | only n = 20 reaches it | 6.45e5 (misses) | 6.66e5 (misses) |
+| 1e-9 | n = 16, d = 3-9, 2.95e4 (187) | n = 16: 2.95e4 (same) | 1.42e6 (misses) | 5.55e2 (misses) |
+| 1e-12 | n = 20, d = 3-5-13, 3.76e5 (275) | only n = 20 reaches it | 4.32e9 (misses) | 2.05e6 (misses) |
+| 1e-15 | n = 20, d = 3-5-15, 3.83e5 (319) | only n = 20 reaches it | 6.45e12 (misses) | 6.66e9 (misses) |
 
 ![Phase map of where co-optimising the cat size pays off](figures/fig3_phase.png)
 
